@@ -318,6 +318,10 @@ Hive.** Once it was recovered, they became testable rather than merely assertabl
 | **Confirmed editorial error** | 1 | §7.6 ("imaginal", zero occurrences) |
 | **Classification discipline, not a critique** | 1 | §7.7 |
 
+**Plus a measured check that went beyond the four critics:** the epistemic discipline holds in
+**all ten parts**, not only Part One — see §7.5a. That is new work, run because Grommet pointed
+out everything above sat in the cheapest chapter.
+
 An earlier version said "two of four anticipated", which was the wrong shape: it buried a
 cross-reference error and a surviving critique in one bucket when they are different kinds of
 thing. Grommet's correction, accepted.
@@ -376,8 +380,19 @@ words:
 And, on the vocabulary that most invites the shelter:
 
 > "You may encounter words such as Field or Source in this territory. They can name a spiritual
-> understanding or a felt relationship with existence. **Their use does not establish a physical
-> field or a verified account of consciousness.**"
+> understanding or a felt relationship with existence. Their use does not establish a physical
+> field or a verified account of consciousness."
+
+**Two further guards in the same contract, both verified verbatim:**
+
+> "Evidence for a component of this framework does not validate the framework as a whole."
+
+> "Scientific language should make an explanation more precise. It should not serve as
+> decorative incense."
+
+The second is the sharper of the two, and Grommet is right that it pre-empts a criticism the
+Hive itself would have made: that spiritual writing borrows scientific authority for decoration.
+The text names that failure and forbids it, one paragraph after the mystical layer is introduced.
 
 **Verdict: the criticism is right as a general hazard and wrong about this text.** The
 framework performs the external check on itself, explicitly, in the chapter where the terms are
@@ -397,8 +412,8 @@ different, and the gap between them is where confident error lives.
 
 and
 
-> "You are allowed to find one part useful and another unhelpful. **You do not owe a model your
-> allegiance because it once gave you language for something important.**"
+> "You are allowed to find one part useful and another unhelpful. You do not owe a model your
+> allegiance because it once gave you language for something important."
 
 **Verdict: answered by the text, in almost the same terms.** The falsifiability hazard is stated
 by the author as a caution about her own framework.
@@ -414,6 +429,65 @@ The body line is empirically disciplined *in the audit flow*. But the framework 
 mystical-symbolic weight to *why* the body votes, and that "why" is **unfalsifiable as
 written**. This remains open because the "why" is a claim about mechanism, and no passage
 recovered supplies a testable one.
+
+---
+
+### 7.5a The epistemic discipline holds across all ten parts — **MEASURED, NEW**
+
+**Grommet's challenge, and it was the right one:** every guard quoted above sits in Part One,
+the epistemic contract — the right place, and also the cheapest. The real test is whether the
+discipline survives the practice chapters, *"where a felt result most wants to stand as
+evidence."* Nobody had run that pass. I ran it.
+
+**Method.** Retrieved all **145 chunks** from `resonant_reality_parts_01_10`, concatenated by
+part in `char_start` order, whitespace-normalised, and counted explicit epistemic guard
+constructions (`does not establish/settle/prove`, `is not the same as/a verdict`,
+`does not automatically`, `not yet a verdict`).
+
+| Part | Chars | Guards |
+|---|---|---|
+| One | 16,130 | 6 |
+| Two | 17,079 | 2 |
+| Three | 21,796 | 4 |
+| Four | 24,895 | 3 |
+| Five | 29,236 | 4 |
+| Six | 9,555 | 2 |
+| Seven | 15,635 | 2 |
+| Eight | 17,792 | 5 |
+| Nine | 17,661 | 2 |
+| Ten | 19,407 | 1 |
+
+**All ten parts carry at least one explicit guard. Zero parts are unguarded.**
+
+**And the guards are in the right grammatical position** — they attach to the *claim*, not the
+*experience*. Grommet's two verified instances, plus mine:
+
+> Part Two (twice): "But the experience itself **does not automatically establish the cause**."
+
+> Part Four: "Fear **does not prove** that danger is present. It also **does not prove** that
+> danger is absent." — both directions guarded, which is unusual and correct.
+
+> Part Eight: "Its felt depth **does not settle** where it came from or **establish** that its
+> message is factually correct."
+
+> Part Nine: "The feeling **does not, by itself, establish** a hidden biography or **prove** a
+> metaphysical explanation."
+
+> Part Ten: "It **does not establish** that a plan can overcome every obstacle, or **validate**
+> Integration as a complete psychological model."
+
+**Result: the Hypothesis in §10.1 is partially answered already, and in the framework's favour.**
+The predicted failure — teaching a distinction and then violating it in practice chapters — does
+**not** show up as absent guarding. The guard is present in every part and correctly aimed.
+
+**Two honest limits on that.** First, a guard *present* is not a guard *adequate*; this counts
+constructions, not whether each one actually blocks the claim it accompanies. Second, the
+counts are thin where it matters most — Part Ten has **one** guard across 19,407 characters,
+the lowest density in the work. If a defect exists, Part Ten is where I would look next, and
+counting guards will not find it.
+
+**This does not overturn §10.1; it narrows it.** The open question is no longer "does the
+discipline survive practice?" but "is a single guard sufficient where the stakes are highest?"
 
 ---
 
