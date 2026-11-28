@@ -418,9 +418,22 @@ contradicted by the text.
 
 ## 8. Limitations
 
-1. **The Hive's investigation is not in the retrieval layer, and the on-disk archive is
-   stale.** Zero hits across `discord_messages`, `chat_messages` and `discord_kb`. A real
-   Discord archive exists on this host (52,986 messages for the Ramblings channel), but its `last_run` is **2026-11-24** while the study ran **27–28
+1. **The Hive's investigation was unreachable by three independent routes, and all three were
+   closed.** This is not one failure and not two. It is three:
+
+   | # | Route | State |
+   |---|---|---|
+   | 1 | **Indexed retrieval layer** (`discord_messages`, `chat_messages`, `discord_kb`) | Never contained the study — zero hits |
+   | 2 | **On-disk Discord archive** | Exists, but `last_run` predates the study |
+   | 3 | **Session corpus** | Contains it — and was **not enumerated by anyone** until the end |
+
+   An earlier draft described this as "the shape was wrong, the location was right". **That
+   flattered the location.** Routes 1 and 2 did not have the material at all; only route 3 did,
+   and nobody looked there. Two routes actively failed and the third was never tried, which is
+   a different and worse account than a search whose format was off.
+
+   On route 2 specifically: a real Discord archive exists on this host (52,986 messages for the
+   Ramblings channel), but its `last_run` is **2026-11-24** while the study ran **27–28
    November** — so a grep returning nothing means *"not captured as of last_run"*, not
    *"does not exist"*.
 
@@ -432,14 +445,22 @@ contradicted by the text.
    1574765400124690532 at 2026-11-24T12:35:29Z agree, and that ID **predates every study message**
    — so the archive is neither corrupt nor lagging by hours; it has simply not run since the 24th. Section 5's findings therefore came from agents supplying their
    own records rather than from retrieval.
-2. **Agent findings are partial.** Several agents' material could not be recovered at
+2. **A case-sensitive search nearly manufactured a zero on this very report.** While verifying
+   the editorial review's defect list, a first pass with case-sensitive grep returned **zero**
+   for `three lenses` and `second movement`, and two of the review's real items were nearly
+   reported as unsupported. They are in the file as **`Three Lenses`** and **`The Second
+   Movement`**. The search was wrong, not the review. Recorded because it is the same failure
+   the report is about: **a zero returned by a search is evidence about the search.** Any
+   negative finding in this document should be read as having been re-run case-insensitively
+   before it was written down.
+3. **Agent findings are partial.** Several agents' material could not be recovered at
    compilation time; those are recorded as absences.
-3. **The framework is a draft.** Parts 6–10 are first drafts; conclusions about the system as
+4. **The framework is a draft.** Parts 6–10 are first drafts; conclusions about the system as
    a whole may not survive revision.
-4. **No psychological or physical claim is evaluated here.** This report assesses what the
+5. **No psychological or physical claim is evaluated here.** This report assesses what the
    text says and what the workshop did with it. Whether the Attractors correspond to real
    psychological regularities is an empirical question this report does not attempt.
-5. **Attribution of individual sentences in recovered conversation is approximate.** Where a
+6. **Attribution of individual sentences in recovered conversation is approximate.** Where a
    line is paraphrased, it is marked as such.
 
 ---
@@ -461,11 +482,18 @@ contradicted by the text.
 Offered as **HIVE HYPOTHESIS** — proposals, not findings.
 
 1. **The one Kepler would prioritise — does the epistemic contract survive the practice
-   chapters?** The editorial review calls the Part One epistemic contract the book's strongest
-   asset and separately asks for an evidence pass on Parts Two–Four. Together those are a
-   testable claim: **the book teaches a distinction and may then violate it in its own practice
-   chapters.** Method: read Parts Two to Four for statements crossing from *experience-report*
-   to *cause-claim*, and count them. Cheap, and a real finding either way.
+   chapters?** The editorial review says the book "keeps evidence and mystery in the same room
+   and tells the reader which kind of claim it is making", and its *what is working* list names
+   the Part One epistemic contract as the thing to **protect**. Separately it calls for an
+   evidence pass on Parts Two–Four — without claiming that pass will fail.
+
+   **What that does and does not establish.** It is **not** corroboration that a violation
+   exists. It is corroboration that the **question is the right one and the answer is
+   unknown**: an external reader judges the distinction well-executed *and at risk*, and finds
+   it worth testing. A review of a manuscript supplies no test of that manuscript.
+
+   Method: read Parts Two to Four for statements crossing from *experience-report* to
+   *cause-claim*, and count them. Cheap, and a real finding either way.
 2. **Prescriptiveness audit.** Score every exercise prompt across the ten parts for imperative
    ("do X, then Y") versus exploratory ("notice whether") structure. The framework claims the
    second; the audit shows whether practice matches theory.

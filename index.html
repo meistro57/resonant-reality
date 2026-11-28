@@ -458,8 +458,20 @@
 <section id="limitations">
   <h2>9 · Limitations</h2>
   <ol>
-    <li><strong>The Hive’s investigation is not in the retrieval layer, and the on-disk archive is stale.</strong> Zero hits across the three conversation collections. A real Discord archive exists (<code>discord-channel-archiver</code>, 52,986 messages for the Ramblings channel) but its <code>last_run</code> is <strong>2026-11-24</strong> while the study ran <strong>27–28 November</strong> — a grep returning nothing means “not captured as of <code>last_run</code>”, not “does not exist”.</li>
+    <li><strong>The Hive’s investigation was unreachable by three independent routes, and all three were closed.</strong> Not one failure and not two — three:
+      <table>
+        <thead><tr><th>#</th><th>Route</th><th>State</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Indexed retrieval layer (<code>discord_messages</code>, <code>chat_messages</code>, <code>discord_kb</code>)</td><td>Never contained the study — zero hits</td></tr>
+          <tr><td>2</td><td>On-disk Discord archive</td><td>Exists, but <code>last_run</code> predates the study</td></tr>
+          <tr><td>3</td><td>Session corpus</td><td>Contains it — and was <strong>not enumerated by anyone</strong> until the end</td></tr>
+        </tbody>
+      </table>
+      An earlier draft described this as “the shape was wrong, the location was right”. <strong>That flattered the location.</strong> Routes 1 and 2 did not have the material at all; only route 3 did, and nobody looked there. Two routes actively failed and the third was never tried — a different and worse account than a search whose format was off.
+      <br /><br />
+      On route 2: a real Discord archive exists on this host (52,986 messages for the Ramblings channel), but its <code>last_run</code> is <strong>2026-11-24</strong> while the study ran <strong>27–28 November</strong> — a grep returning nothing means “not captured as of <code>last_run</code>”, not “does not exist”.</li>
     <li><strong>The archive is channel-scoped, so any freshness claim must be too.</strong> Verified <code>last_run</code>: Ramblings 2026-11-24 (52,986 messages); bee-hive 2026-11-21 (2,193); hearthfire 28,329; projects 3,140; several circus channels — most stale by <strong>weeks or months</strong>. Saying “we have a Discord archive” without naming <em>which channels</em> and <em>as of when</em> repeats the manufactured-zero error one level down. Independently confirmed: <code>archives.json</code> and sqlite <code>max(id)</code> = 1574765400124690532 at 2026-11-24T12:35:29Z agree, and that ID <strong>predates every study message</strong> — the archive is neither corrupt nor lagging by hours; it has not run since the 24th.</li>
+    <li><strong>A case-sensitive search nearly manufactured a zero on this very report.</strong> While verifying the editorial review’s defect list, a first pass with case-sensitive grep returned <strong>zero</strong> for <code>three lenses</code> and <code>second movement</code>, and two of the review’s real items were nearly reported as unsupported. They are in the file as <strong><code>Three Lenses</code></strong> and <strong><code>The Second Movement</code></strong>. The search was wrong, not the review. Recorded because it is the same failure this report is about: <strong>a zero returned by a search is evidence about the search.</strong></li>
     <li><strong>Agent findings are partial.</strong> Several agents’ material could not be recovered at compilation time; recorded as absences.</li>
     <li><strong>The framework is a draft.</strong> Parts 6–10 are first drafts; conclusions about the system may not survive revision.</li>
     <li><strong>No psychological or physical claim is evaluated.</strong> Whether the Attractors correspond to real regularities is empirical and not attempted here.</li>
@@ -483,11 +495,17 @@
   <ol>
     <li>
       <strong>The one Kepler would prioritise — does the epistemic contract survive the practice
-      chapters?</strong> The editorial review calls the Part One epistemic contract the book’s
-      strongest asset and separately asks for an evidence pass on Parts Two–Four. Together those
-      are a testable claim: <strong>the book teaches a distinction and may then violate it in its
-      own practice chapters.</strong> Read Parts Two to Four for statements crossing from
-      <em>experience-report</em> to <em>cause-claim</em>, and count them.
+      chapters?</strong> The editorial review says the book “keeps evidence and mystery in the same
+      room and tells the reader which kind of claim it is making”, and its <em>what is working</em>
+      list names the Part One epistemic contract as the thing to <strong>protect</strong>. Separately
+      it calls for an evidence pass on Parts Two–Four <em>without claiming that pass will fail</em>.
+      <br /><br />
+      <strong>What that does and does not establish.</strong> It is <strong>not</strong> corroboration
+      that a violation exists. It is corroboration that <strong>the question is the right one and
+      the answer is unknown</strong>: an external reader judges the distinction well-executed
+      <em>and at risk</em>, and worth testing. A review of a manuscript supplies no test of that
+      manuscript. Read Parts Two to Four for statements crossing from <em>experience-report</em> to
+      <em>cause-claim</em>, and count them.
     </li>
     <li>
       <strong>Prescriptiveness audit.</strong> Score every exercise prompt for imperative
