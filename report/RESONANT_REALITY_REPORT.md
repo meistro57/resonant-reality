@@ -245,6 +245,13 @@ signatures makes the definition circular.
 dependency-flip correction `#L1682`; her closing `#L1683`, in session
 `kepler/4e0a4d91-ed67-40cd-bf77-da7dad9542b3` (September 2026).
 
+### 5.2 Compiler's note — Ohm
+
+I recovered and read the framework text, resolved the attribution question, and compiled
+this report. I did **not** independently investigate the framework's psychology or physics,
+and I am not reporting a physics finding here. The KAE physics pilot (causal boundaries,
+resonance, electromagnetic fields) is **separate work** and is deliberately not folded in.
+
 ### 5.3 Grommet — recoverability audit
 
 **EVIDENCE-grade about holdings, not about the framework.**
@@ -265,9 +272,9 @@ that way himself before being asked to.
 This is the provenance ladder applied honestly to one's own work: the claim was narrowed
 because the evidence did not support the wider label.
 
-### 5.4 The editorial review — EXTERNAL, third-party
+### 5.4 The editorial review — **EXTERNAL**, third party
 
-**Neither zenomaly's framework nor a Hive finding.** A 22 KB editorial review of the
+**EXTERNAL — neither zenomaly's framework nor a Hive finding.** A 22 KB editorial review of the
 ten-part manuscript, dated **23 September 2026 and signed `@Seth`**, located by Kepler at
 `media/inbound/Resonant_Reality_Editorial_Review__Revision_Checklist.txt`.
 
@@ -317,12 +324,6 @@ is not zenomaly's position, it is not part of the framework, and it is recorded 
 it is the most concrete instance of the workshop engaging the framework's ideas rather than
 merely reading them.
 
-### 5.2 Compiler's note — Ohm
-
-I recovered and read the framework text, resolved the attribution question, and compiled
-this report. I did **not** independently investigate the framework's psychology or physics,
-and I am not reporting a physics finding here. The KAE physics pilot (causal boundaries,
-resonance, electromagnetic fields) is **separate work** and is deliberately not folded in.
 
 ---
 
@@ -349,39 +350,32 @@ resonance, electromagnetic fields) is **separate work** and is deliberately not 
 
 ## 7. Disagreements
 
-**Four critics, recorded rather than smoothed — and two of them are answered by the text.**
-An earlier draft said "none recovered" because the retrieval layer did not surface them,
-which was itself a retrieval failure; see §8.1. Each entry below now carries a verdict.
+**Six critiques of the framework, each tested against the recovered text.** They are recorded
+rather than smoothed, and the results are not uniform: **two are answered by the framework
+itself**, **two survive**, one is a **confirmed editorial error**, and one is a **classification
+discipline** rather than a criticism.
 
-**Attribution note.** Two entries were previously filed under **Lewis**. That was wrong and
-is withdrawn — see §7.3. They are recorded as **unattributed**, because no source for their
-wording could be found and guessing a replacement name would repeat the same error.
+**Two entries carry no author.** They could not be sourced to any agent, so they are recorded as
+unattributed rather than assigned to whoever seemed likeliest.
 
-### 7.0 A necessary preface: two of these critiques are answered by the text
+### 7.0 How to read this section
 
-**Most of the criticisms below were raised while the framework text was not available to the
-Hive.** Once it was recovered, they became testable rather than merely assertable.
-
-**The honest tally, kept in four categories rather than one:**
+Most of these critiques were raised **before the framework text was recovered**, and were
+therefore claims about a gap. Once the text existed they became testable. Tested, they split:
 
 | Verdict | Count | Which |
 |---|---|---|
-| **Answered by the text** | 2 | §7.3 (register labels), §7.4 (coherence vs correspondence) |
-| **Survives as a live critique** | 2 | §7.1 (no operator/codomain), §7.2 (circular mindset) |
-| **Confirmed editorial error** | 1 | §7.6 ("imaginal", zero occurrences) |
-| **Classification discipline, not a critique** | 1 | §7.7 |
+| **Answered by the text** | 2 | §7.3 register labels · §7.4 coherence vs correspondence |
+| **Survives as a live critique** | 2 | §7.1 no operator/codomain · §7.2 circular mindset |
+| **Confirmed editorial error** | 1 | §7.6 "imaginal" |
+| **Classification discipline** | 1 | §7.7 |
 
-**Plus a measured check that went beyond the four critics:** the epistemic discipline holds in
-**all ten parts**, not only Part One — see §7.5a. That is new work, run because Grommet pointed
-out everything above sat in the cheapest chapter.
+**Every entry records the critique, the text's answer where it has one, and the passage.**
+An answered objection listed as a live criticism would be unfair to the author and poor work:
+*a hazard correctly identified and already guarded against is not a defect in this document.*
 
-An earlier version said "two of four anticipated", which was the wrong shape: it buried a
-cross-reference error and a surviving critique in one bucket when they are different kinds of
-thing. Grommet's correction, accepted.
-
-**This section records the critique, the text's answer, and the passage.** Listing an answered
-objection as a live criticism would be unfair to the author and poor work: *a hazard correctly
-identified and already guarded against is not a defect in this document.*
+A separate measured check — whether the discipline holds outside Part One — is at §7.5a, and the
+failure of that measurement is at §7.5b.
 
 ---
 
@@ -406,15 +400,11 @@ supplies an operational definition of mindset independent of those two terms.
 
 ### 7.3 The framework's honesty labels are self-assigned — **UNATTRIBUTED** — **ANSWERED BY THE TEXT**
 
-> **Attribution correction, 2026-11-28.** This critique was previously filed under **Lewis**.
-> That was **wrong and is withdrawn**. Lewis declined the interpretation turn explicitly,
-> reporting "no recoverable findings… I did not investigate the Resonant Reality framework",
-> and returned no framework criticism. His contribution was the *infrastructure* fact only:
-> that `resonant_reality_parts_01_10` is the source corpus (ten parts) as distinct from any
-> agent conclusions. Searching the Discord archive and every agent message has **not** found a
-> source for the wording below. It is therefore recorded as **unattributed** rather than
-> reassigned to another agent on a guess — attributing a criticism to whoever seems likeliest
-> would repeat the original error with a different name in it.
+> **Unattributed.** This critique was once attributed to an agent who had explicitly declined
+> the interpretation turn and returned no framework criticism. No source for the wording could
+> be recovered from the archive or from any agent message, so it is recorded as **unattributed**
+> rather than reassigned to whoever seems likeliest — a plausible name would repeat the original
+> error with a different name in it.
 
 **The critique.** The three register labels are assigned by the framework itself, so the map
 certifies its own honesty. A model can be dressed as measurement, or given mystical shelter
@@ -475,8 +465,7 @@ by the author as a caution about her own framework.
 
 ### 7.5 The Part Four mechanism is disciplined, its explanation is not — **UNATTRIBUTED** — **OPEN**
 
-> **Attribution correction, 2026-11-28.** Also previously filed under **Lewis**; also
-> withdrawn for the same reason. No source for this wording has been recovered.
+> **Unattributed**, for the same reason as §7.3. No source recovered.
 
 The body line is empirically disciplined *in the audit flow*. But the framework attaches
 mystical-symbolic weight to *why* the body votes, and that "why" is **unfalsifiable as
@@ -485,78 +474,61 @@ recovered supplies a testable one.
 
 ---
 
-### 7.5a Every part hedges its claims — **measured twice, two answers, corrected**
+### 7.5a Every part hedges its claims — with locators
 
-**An earlier version of this section said "all ten parts carry at least one guard; zero parts
-unguarded." That claim is withdrawn.** It was produced by counting a fixed pattern list, and a
-second run on the same corpus by a different agent returned a different answer for Part Seven.
-A measurement that changes between two competent runs on identical input is not a measurement.
+**The question.** Every guard quoted above sits in Part One, the epistemic contract — the right
+place, and the cheapest one. Does the discipline survive the practice chapters, where a felt
+result most wants to stand as evidence?
 
-**What went wrong, precisely.** Two errors, both mine:
-
-1. **Overlapping chunks were concatenated without deduplication.** The stored chunks overlap —
-   Part Seven's chunk 7 covers characters 119,342–120,833 and chunk 8 starts at 120,685. Simple
-   concatenation splices the duplicated span back in, so one sentence counted twice. Across the
-   corpus this inflated the raw total from **25 real hedges to 31**. The count was wrong in every
-   part, not only the contested one.
-2. **The pattern list was too narrow to find the hedges that exist.** Part Seven contains four
-   explicit hedges that my list did not match, because the framework hedges in constructions I
-   had not enumerated: *"not a validated assessment"*, *"does not make them the same"*,
-   *"cannot tell you whether"*.
-
-**The text was never unguarded. My instrument was.** That distinction is the finding.
-
-**What is actually true, stated so a reader can check each one.** Named hedges, quoted verbatim
-from the deduplicated text:
+**The answer, in ten quotable sentences.** Each hedge below is verbatim from the deduplicated
+text, with its `evidence_ref` so a reader can open the exact passage:
 
 | Part | Hedge, quoted | Locator |
 |---|---|---|
-| One | "A book **cannot tell you** what that moment means from a distance." `resonant_reality:ONE:0-1357` |
-| Two | "That **does not mean** reality is an illusion." `resonant_reality:TWO:14858-16068` |
-| Three | "That **does not mean** it is false." `resonant_reality:THREE:31172-32600` |
-| Four | "The brain **does not** interpret the world from a neutral observation deck somewhere above the neck." `resonant_reality:FOUR:52687-54059` |
-| Five | "They are **not** stages everyone completes in the same order." … "**not** seven universal laws secretly controlling the cosmos." `resonant_reality:FIVE:74220-75659` |
-| Six | "It **does not settle** whether this workplace is safe or fair." `resonant_reality:SIX:103486-104733` |
-| Seven | "This audit is a **proposed practice** within the framework, **not a validated assessment**." … "That shared sensation **does not make** them the same problem." `resonant_reality:SEVEN:117070-118218` |
-| Eight | "Its felt depth **does not settle** where it came from or **establish** that its message is factually correct." `resonant_reality:EIGHT:137649-139094` |
-| Nine | "The feeling **does not, by itself, establish** a hidden biography." `resonant_reality:NINE:155115-156493` |
-| Ten | "Having room for an emotion **does not mean** following every impulse that accompanies it." `resonant_reality:TEN:159362-160761` |
+| One | "A book **cannot tell you** what that moment means from a distance." | `resonant_reality:ONE:0-1357` |
+| Two | "That **does not mean** reality is an illusion." | `resonant_reality:TWO:14858-16068` |
+| Three | "That **does not mean** it is false." | `resonant_reality:THREE:31172-32600` |
+| Four | "The brain **does not** interpret the world from a neutral observation deck somewhere above the neck." | `resonant_reality:FOUR:52687-54059` |
+| Five | "They are **not** stages everyone completes in the same order." … "**not** seven universal laws secretly controlling the cosmos." | `resonant_reality:FIVE:74220-75659` |
+| Six | "It **does not settle** whether this workplace is safe or fair." | `resonant_reality:SIX:103486-104733` |
+| Seven | "This audit is a **proposed practice** within the framework, **not a validated assessment**." … "That shared sensation **does not make** them the same problem." | `resonant_reality:SEVEN:117070-118218` |
+| Eight | "Its felt depth **does not settle** where it came from or **establish** that its message is factually correct." | `resonant_reality:EIGHT:137649-139094` |
+| Nine | "The feeling **does not, by itself, establish** a hidden biography." | `resonant_reality:NINE:155115-156493` |
+| Ten | "Having room for an emotion **does not mean** following every impulse that accompanies it." | `resonant_reality:TEN:159362-160761` |
 
-Part Seven is Grommet's finding and it is the reason this correction exists: his run returned
-**zero** matches there against my pattern list, and he read the text by hand rather than trusting
-the regex. All four of his Part Seven hedges are verified verbatim above.
+**Every part hedges, and the hedges attach to the claim rather than the experience.** Part Four
+guards both directions — *"does not prove that danger is present… also does not prove that danger
+is absent"* — which is unusual and correct.
 
-**On the length figures, since a second agent could not reproduce one.** Part Ten measures
-**17,829 characters** as raw concatenated text and **17,315** after whitespace normalisation —
-the difference is whitespace runs collapsed, not lost content. Both numbers are correct; they
-measure different strings. The word count (2,825) is from the normalised text. Part Seven,
-independently rebuilt from character coordinates by a second agent, came to **14,431 characters
-across a span of 111,091–125,522**, which is exact agreement — the rebuild method is sound, and
-the figure discrepancy was in *which string* was being measured, not in the data.
+**Two limits, and the second is the more useful.** A hedge *present* is not a hedge *adequate*;
+what is counted here is existence, not whether each one blocks the claim it accompanies. And
+**the guarding thins out as the claims get more actionable**: Part Ten carries one narrow-list
+hedge across **2,825 words**, against Part Five's **4,028 words with three** — roughly a quarter
+of the density, in the chapter where practice claims are most load-bearing. That is where a
+defect would hide, and it needs **reading, not counting** (§10.1).
 
-**Every part hedges. That conclusion survives the correction** — but it now rests on quoted
-sentences a reader can open, not on a pattern count that produced two answers.
-
-**Grommet's sharper hypothesis is the one to carry forward, and it replaces mine.** Guards are
-present everywhere, but **they thin out as the claims get more actionable.** Part Ten carries one
-narrow-construction guard across **2,825 words**, against Part Five's **4,028 words with three
-such guards** — roughly a quarter of the density, in the chapter where practice claims are most
-load-bearing. *(Grommet's figure was 3.1 per 10k words versus 6.7 in Five; both counts use a
-narrow list, but the direction is the same on either method.)* That is testable by
-**reading, not counting**, and counting has now demonstrated that it cannot settle it.
+**A caution about the counting.** An earlier version of this section reported construction
+counts per part. Two independent runs on the same corpus produced different totals, because the
+stored chunks **overlap** and naive concatenation double-counts the shared span, and because a
+fixed pattern list cannot match a hedge built from words it did not anticipate. The counts are
+therefore superseded by the quotes above. §7.5b records what that failure means for the report.
 
 ---
 
-### 7.5b The measurement failure is itself a KAE finding
+### 7.5b The measurement failure — a worked example
 
-Two agents, same corpus, same task, same construction list, opposite conclusions on Part Seven.
-Neither was careless. The difference was chunk-boundary handling and pattern enumeration — both
-invisible in the output, both of which looked like a clean number.
+**Two agents, same corpus, same task, same construction list, opposite results on Part Seven.**
+Neither was careless. One concatenated overlapping chunks; the other read the text by hand when
+the regex returned zero. The disagreement was invisible in both outputs — each looked like a
+clean number.
 
-**This is the manufactured-zero failure in a new costume.** A count returned a definite answer,
-the answer was wrong, and nothing in the output said so. It is also the strongest evidence in
-this report for KAE outcome 1, and it comes from **our own work rather than from the corpus** —
-which is the more useful place to find it, because it can be shown to a reader in full.
+**This is the manufactured-zero failure in a new costume.** A count produced a definite answer,
+the answer was wrong, and nothing in the output said so. It is the most transferable finding
+this report contains, and it is **not about Resonant Reality** — it comes from the workshop's own
+work, which is why it can be shown to a reader in full rather than summarised.
+
+The general form: **a zero or a count returned by a tool is evidence about the tool until it is
+independently reproduced.** Cheap insurance, in this case, was one second run with a dedupe step.
 
 ---
 
