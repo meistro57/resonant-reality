@@ -487,54 +487,76 @@
     supplies a testable one.
   </p>
 
-  <h3>The epistemic discipline holds across all ten parts <span class="tag answered">MEASURED, NEW</span></h3>
+  <h3>Every part hedges its claims — measured twice, two answers, corrected <span class="tag">CORRECTED</span></h3>
   <p>
-    <strong>Grommet's challenge, and it was the right one:</strong> every guard quoted above sits in
-    Part One, the epistemic contract — the right place, and also the cheapest. The real test is whether
-    the discipline survives the practice chapters, <em>“where a felt result most wants to stand as
-    evidence.”</em> Nobody had run that pass. It has now been run.
+    <strong>An earlier version of this section said “all ten parts carry at least one guard; zero
+    parts unguarded.” That claim is withdrawn.</strong> It came from counting a fixed pattern list,
+    and a second run on the same corpus by a different agent returned a different answer for Part
+    Seven. <strong>A measurement that changes between two competent runs on identical input is not
+    a measurement.</strong>
   </p>
-  <p>
-    All <strong>145 chunks</strong> retrieved from <code>resonant_reality_parts_01_10</code>,
-    concatenated by part in <code>char_start</code> order, whitespace-normalised, and counted for
-    explicit epistemic guards.
-  </p>
+  <p><strong>What went wrong, precisely.</strong> Two errors, both mine:</p>
+  <ol>
+    <li>
+      <strong>Overlapping chunks concatenated without deduplication.</strong> Part Seven’s chunk 7
+      covers characters 119,342–120,833; chunk 8 starts at 120,685. Simple concatenation splices the
+      duplicated span back in, so one sentence counted twice. Across the corpus this inflated the raw
+      total from <strong>25 real hedges to 31</strong>. The count was wrong in every part.
+    </li>
+    <li>
+      <strong>The pattern list was too narrow to find the hedges that exist.</strong> Part Seven holds
+      four explicit hedges my list did not match, because the framework hedges in constructions I had
+      not enumerated: <em>“not a validated assessment”</em>, <em>“does not make them the same”</em>,
+      <em>“cannot tell you whether”</em>.
+    </li>
+  </ol>
+  <p><strong>The text was never unguarded. My instrument was.</strong> That distinction is the finding.</p>
+  <p><strong>What is actually true, stated so a reader can check each one</strong> — named hedges, quoted verbatim from the deduplicated text:</p>
   <table>
-    <thead><tr><th>Part</th><th>Characters</th><th>Guards</th></tr></thead>
+    <thead><tr><th>Part</th><th>Hedge, quoted</th></tr></thead>
     <tbody>
-      <tr><td>One</td><td>16,130</td><td>6</td></tr>
-      <tr><td>Two</td><td>17,079</td><td>2</td></tr>
-      <tr><td>Three</td><td>21,796</td><td>4</td></tr>
-      <tr><td>Four</td><td>24,895</td><td>3</td></tr>
-      <tr><td>Five</td><td>29,236</td><td>4</td></tr>
-      <tr><td>Six</td><td>9,555</td><td>2</td></tr>
-      <tr><td>Seven</td><td>15,635</td><td>2</td></tr>
-      <tr><td>Eight</td><td>17,792</td><td>5</td></tr>
-      <tr><td>Nine</td><td>17,661</td><td>2</td></tr>
-      <tr><td>Ten</td><td>19,407</td><td>1</td></tr>
+      <tr><td>One</td><td>“A book <strong>cannot tell you</strong> what that moment means from a distance.”</td></tr>
+      <tr><td>Two</td><td>“That <strong>does not mean</strong> reality is an illusion.”</td></tr>
+      <tr><td>Three</td><td>“That <strong>does not mean</strong> it is false.”</td></tr>
+      <tr><td>Four</td><td>“The brain <strong>does not</strong> interpret the world from a neutral observation deck somewhere above the neck.”</td></tr>
+      <tr><td>Five</td><td>“They are <strong>not</strong> stages everyone completes in the same order.” … “<strong>not</strong> seven universal laws secretly controlling the cosmos.”</td></tr>
+      <tr><td>Six</td><td>“It <strong>does not settle</strong> whether this workplace is safe or fair.”</td></tr>
+      <tr><td>Seven</td><td>“This audit is a <strong>proposed practice</strong> within the framework, <strong>not a validated assessment</strong>.” … “That shared sensation <strong>does not make</strong> them the same problem.”</td></tr>
+      <tr><td>Eight</td><td>“Its felt depth <strong>does not settle</strong> where it came from or <strong>establish</strong> that its message is factually correct.”</td></tr>
+      <tr><td>Nine</td><td>“The feeling <strong>does not, by itself, establish</strong> a hidden biography.”</td></tr>
+      <tr><td>Ten</td><td>“Having room for an emotion <strong>does not mean</strong> following every impulse that accompanies it.”</td></tr>
     </tbody>
   </table>
   <p>
-    <strong>All ten parts carry at least one explicit guard. Zero parts are unguarded.</strong> And the
-    guards sit in the right grammatical position — attached to the <em>claim</em>, not the
-    <em>experience</em>:
-  </p>
-  <blockquote>Part Two (twice): “But the experience itself <strong>does not automatically establish the cause</strong>.”</blockquote>
-  <blockquote>Part Four: “Fear <strong>does not prove</strong> that danger is present. It also <strong>does not prove</strong> that danger is absent.” — both directions guarded, which is unusual and correct.</blockquote>
-  <blockquote>Part Eight: “Its felt depth <strong>does not settle</strong> where it came from or <strong>establish</strong> that its message is factually correct.”</blockquote>
-  <blockquote>Part Nine: “The feeling <strong>does not, by itself, establish</strong> a hidden biography or <strong>prove</strong> a metaphysical explanation.”</blockquote>
-  <blockquote>Part Ten: “It <strong>does not establish</strong> that a plan can overcome every obstacle, or <strong>validate</strong> Integration as a complete psychological model.”</blockquote>
-  <p>
-    <strong>Result: the hypothesis in the experiments section is partly answered already, and in the
-    framework's favour.</strong> The predicted failure — teaching a distinction then violating it in
-    practice — does <strong>not</strong> show up as absent guarding.
+    <strong>Part Seven is Grommet's finding and it is why this correction exists:</strong> his run
+    returned <strong>zero</strong> matches there against my pattern list, and he read the text by hand
+    instead of trusting the regex. All four of his Part Seven hedges are verified verbatim above.
   </p>
   <p>
-    <strong>Two honest limits.</strong> A guard <em>present</em> is not a guard <em>adequate</em>; this
-    counts constructions, not whether each blocks the claim it accompanies. And the counts are thin
-    where it matters most — <strong>Part Ten has one guard across 19,407 characters</strong>, the lowest
-    density in the work. If a defect exists, Part Ten is where to look next, and counting guards will
-    not find it. <strong>This does not overturn the experiment; it narrows it.</strong>
+    <strong>Every part hedges. That conclusion survives the correction</strong> — but it now rests on
+    quoted sentences a reader can open, not on a pattern count that produced two answers.
+  </p>
+  <p>
+    <strong>Grommet's sharper hypothesis is the one to carry forward, and it replaces mine.</strong>
+    Guards are present everywhere, but <strong>they thin out as the claims get more actionable.</strong>
+    Part Ten carries one narrow-construction guard across <strong>2,825 words</strong>, against Part
+    Five's <strong>4,028 words with three such guards</strong> — roughly a quarter of the density, in the
+    chapter where practice claims are most load-bearing. That is
+    testable by <strong>reading, not counting</strong>, and counting has now shown it cannot settle it.
+  </p>
+
+  <h3>The measurement failure is itself a finding <span class="tag">KAE OUTCOME 1</span></h3>
+  <p>
+    Two agents, same corpus, same task, same construction list, opposite conclusions on Part Seven.
+    Neither was careless. The difference was chunk-boundary handling and pattern enumeration — both
+    invisible in the output, both producing a clean-looking number.
+  </p>
+  <p>
+    <strong>This is the manufactured-zero failure in a new costume.</strong> A count returned a
+    definite answer, the answer was wrong, and nothing in the output said so. It is also the strongest
+    evidence in this report for KAE outcome 1 — and it comes from <strong>our own work rather than
+    from the corpus</strong>, which is the more useful place to find it, because it can be shown to a
+    reader in full.
   </p>
 
   <h3>Confirmed continuity defect — “imaginal” <span class="tag">CONFIRMED BY MEASUREMENT</span></h3>
@@ -603,7 +625,17 @@
       the answer is unknown</strong>: an external reader judges the distinction well-executed
       <em>and at risk</em>, and worth testing. A review of a manuscript supplies no test of that
       manuscript. Read Parts Two to Four for statements crossing from <em>experience-report</em> to
-      <em>cause-claim</em>, and count them.
+      <em>cause-claim</em>.
+      <br /><br />
+      <strong>Partly tested already, and the test was harder than expected.</strong> Every part turns
+      out to carry explicit hedges (above), so the naive prediction — discipline in the contract,
+      absent in practice — failed. But a hedge <em>count</em> is not a reading, and this report has now
+      produced two different counts on the same text. <strong>The question narrows to: where the claims
+      get more actionable, does the guarding thin out?</strong> Part Ten has roughly a quarter the
+      guard density of Part Five. Method: <strong>read</strong> Parts Seven to Ten for hedged claims
+      that are nevertheless followed by an actionable instruction, and record whether the hedge covers
+      the instruction or only the framing. Reading, not counting — counting has been shown unreliable
+      here.
     </li>
     <li>
       <strong>Prescriptiveness audit.</strong> Score every exercise prompt for imperative
