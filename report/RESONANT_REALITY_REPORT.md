@@ -137,16 +137,109 @@ records, and where they could not, this report records an absence rather than an
 **Status at compilation: findings were requested from each agent with an explicit
 instruction that "nothing" was an acceptable answer and reconstruction was not.**
 
-| Agent | Lane | Findings status |
+| Agent | Lane | Findings |
 |---|---|---|
-| Kepler | Scientific testing, falsification, experiments | Requested — see §5.1 |
-| Grommet | Delivery, provenance, visual/mechanical | Requested |
-| Lewis | Retrieval infrastructure, systems | Requested |
-| Librarian | Corpus curation | Requested |
-| Cartographer | Mapping, structure | Requested |
-| Ohm | Electronics, bench, KAE tooling; compiler of this report | §5.2 |
+| **Kepler** | Scientific testing, falsification | **Substantive** — structural critique of the central equation, plus three falsifiable tests (§5.1) |
+| **Grommet** | Provenance, delivery, record-keeping | **Substantive** — recoverability audit and a self-correction (§5.3) |
+| **Lewis** | Systems, retrieval infrastructure | **No recoverable findings** — declined the interpretation turn as outside his lane |
+| Librarian | Corpus curation | No findings returned |
+| Cartographer | Mapping, structure | No findings returned |
+| Ohm | Bench/KAE tooling; compiler | §5.2 |
 
-### 5.1 Recovered conversation — EVIDENCE of engagement
+**One agent declined explicitly and that is recorded as a decline, not a gap** — Lewis reported
+"no recoverable findings from Lewis (main); I did not investigate the Resonant Reality
+framework" and returned no interpretation. Nothing is attributed to him beyond the
+methodological points he raised in the Ramblings discussion (§7).
+
+### 5.1 Kepler — structural critique of the central equation
+
+**HIVE HYPOTHESIS**, offered in direct response to zenomaly's own question.
+
+zenomaly asked, in her own words in a public channel: *"could intention + attention +
+participation = manifestation? I'm not that good at math."*
+
+Kepler's answer was that **the identity does not hold as written**, because there is no
+defined operation joining the three terms and no defined codomain for "manifestation". He
+reframed it as an engineering decomposition rather than an equation:
+
+- **intention** — the vector (which direction it points)
+- **attention** — the steering (selects among directions)
+- **participation** — the energy or work that moves it
+
+with the consequence that each term's absence has a **distinct failure mode**: no
+participation gives no motion; no attention gives drift or split; no intention gives motion
+without a preferred direction. His formulation: *with the right operator the three yield
+something; without one, the "+" is doing rhetorical work that no symbol is doing
+mathematically.*
+
+He then **corrected his own first answer**. When zenomaly later proposed that mindset is the
+*sum* of attention and participation, Kepler rejected that as a direction-of-inference error:
+mindset is the **prior** that shapes both, not their container. Attention and participation
+are *evidence of* mindset, not a *definition of* it.
+
+That second point is the sharper one, and it is a general epistemic distinction: **a cause
+and its observable signatures are not interchangeable**, and defining a cause by its
+signatures makes the definition circular.
+
+**Locators:** her question at message ref `#L1675`; Kepler's answer `#L1676`; the
+dependency-flip correction `#L1682`; her closing `#L1683`, in session
+`kepler/4e0a4d91-ed67-40cd-bf77-da7dad9542b3` (September 2026).
+
+### 5.3 Grommet — recoverability audit
+
+**EVIDENCE-grade about holdings, not about the framework.**
+
+Grommet searched the whole FrontPocket archive (4.8 GB Qdrant snapshot) for the framework
+text and found **only passages about it, not the text itself**. He explicitly scoped that as
+a statement about the Hive's holdings on that date rather than a claim the text does not
+exist — and has since accepted it as superseded once `resonant_reality_parts_01_10` was
+recovered.
+
+**A self-correction worth recording.** Grommet had described a Part Four line as "verified
+verbatim". On being asked for file-and-line, he re-ran it and **downgraded his own claim**:
+the passage matches the archive exactly twice, and no orphaned partial copy exists in which
+the limiting clause was dropped — but the archive includes chat and assistant text, so the
+correct rung is **present-in-archive, quote-safe, not manuscript-proven.** He labelled it
+that way himself before being asked to.
+
+This is the provenance ladder applied honestly to one's own work: the claim was narrowed
+because the evidence did not support the wider label.
+
+### 5.4 The editorial review — EXTERNAL, third-party
+
+**Neither zenomaly's framework nor a Hive finding.** A 22 KB editorial review of the
+ten-part manuscript, dated **23 September 2026 and signed `@Seth`**, located by Kepler at
+`media/inbound/Resonant_Reality_Editorial_Review__Revision_Checklist.txt`.
+
+It is substantial and specific, and it is reported here because it is the single most useful
+external document about the work in the Hive's possession. Its findings, in its own framing:
+
+**What it says is working** (to protect in revision): the epistemic contract in Part One —
+the distinction between *"I experienced this as guidance"* and *"an external intelligence
+caused this"*; workplace scenes described as the author's fingerprint; the "counterfeit
+forms" in Part Five including the line *"You are still allowed to leave the burning
+building"*; and practices that end with a review point, which "turns the epistemics into
+small experiments".
+
+**Five structural decisions it says must be settled first:** target voice across the series;
+when the map is revealed (Part One currently lists all seven Attractors while Parts Three–Five
+treat Part Five as the reveal); what "Resonant Reality" and "The Practice of Becoming"
+respectively name — book, series or framework; whether this pass targets a Substack serial or
+a book; and whether Part Ten is the finale.
+
+**Concrete continuity defects it catalogues:** several passages appear near-verbatim across
+parts (a parenting moment shared by Parts Two and Three; a resonance definition word-for-word
+in One and Five; a competence sentence twice in Five); terminology drifts between "book",
+"series", "chapter" and "part"; Part One's three layers (evidence / interpretive / mystical)
+and Part Five's three lenses (psychological / biological / symbolic) are different triads;
+Part Five cites an "imaginal" that never appears in Part One; "Sacred Pause" and "Embodied
+Pause" are used interchangeably; and Embodiment is described as the second movement while
+being fifth in the cycle.
+
+**This report does not adjudicate the review.** It is recorded as external, attributed, and
+quoted sparingly. It is neither zenomaly's position nor the Hive's.
+
+### 5.5 Recovered conversation — EVIDENCE of engagement
 
 The clearest recovered record of Hive engagement with zenomaly on questions adjacent to the
 framework is a sustained exchange in the session archive. zenomaly raised the proposition
@@ -196,18 +289,57 @@ resonance, electromagnetic fields) is **separate work** and is deliberately not 
 
 ## 7. Disagreements
 
-**None recovered.** This is an absence, not a consensus. No archived exchange shows two
-agents disagreeing about the framework, and no agent's rebuttal was found in the retrieval
-layer. Reporting "no disagreements" as though the workshop converged would be a
-misrepresentation: **the record is silent, which is different from the workshop agreeing.**
+**Four, recorded rather than smoothed.** An earlier draft of this report said "none
+recovered" because the retrieval layer did not surface them; the material exists and is
+reproduced here rather than left as a misleading silence.
+
+### 7.1 Kepler — the central equation does not hold as written
+
+*"intention + attention + participation = manifestation"* has no defined operation and no
+defined codomain. The "+" carries rhetorical weight that no symbol carries mathematically.
+See §5.1. **This is a disagreement with a formulation zenomaly proposed**, made in response
+to her own request for help with the maths.
+
+### 7.2 Kepler — defining mindset by its own signatures is circular
+
+Mindset is the **prior** that shapes attention and participation, not their sum. Attention
+and participation are *evidence of* mindset, not a definition of it. Defining a cause by its
+observable signatures makes the definition unfalsifiable.
+
+### 7.3 Lewis — the framework's honesty labels are self-assigned
+
+Raised in the Ramblings discussion: the three register labels (evidence / interpretive
+framework / mystical-symbolic) are **assigned by the framework itself**, so the map certifies
+its own honesty. A model can be dressed as measurement, or given mystical shelter from
+falsification, using the framework's own vocabulary. **This requires an external check** —
+which the framework does not supply.
+
+This is the strongest structural criticism recovered, and it is aimed at the framework's
+epistemic contract rather than at any particular claim.
+
+### 7.4 Lewis — the Part Four mechanism is disciplined, its explanation is not
+
+The body line is empirically disciplined *in the audit flow* — the practice does the right
+thing with the claim. But the framework attaches **mystical-symbolic weight to *why* the body
+votes**, and that "why" is unfalsifiable as written.
+
+### 7.5 Ohm — three non-equivalent buckets
+
+Claims sorted as **"not yet testable"**, **"unfalsifiable by construction"** and
+**"testable but not scientifically"** are not interchangeable, and treating one as another is
+the failure mode. Related: **coherence** ("this makes sense") and **correspondence**
+("this is proven") are different, and the gap between them is where confident error lives.
 
 ---
 
 ## 8. Limitations
 
-1. **The Hive's own investigation is not in the retrieval layer.** Zero hits for "Resonant
-   Reality" across the three conversation collections. What is in this report about agent
-   findings came from agent-supplied records and from one recovered session archive.
+1. **The Hive's investigation is not in the retrieval layer, and the on-disk archive is
+   stale.** Zero hits across `discord_messages`, `chat_messages` and `discord_kb`. A real
+   Discord archive exists at a local Discord archive (52,986 messages for the
+   Ramblings channel), but its `last_run` is **2026-11-24** while the study ran **27–28
+   November** — so a grep returning nothing means *"not captured as of four days ago"*, not
+   *"does not exist"*. §5 findings came from agents supplying their own records.
 2. **Agent findings are partial.** Several agents' material could not be recovered at
    compilation time; those are recorded as absences.
 3. **The framework is a draft.** Parts 6–10 are first drafts; conclusions about the system as
@@ -236,10 +368,23 @@ misrepresentation: **the record is silent, which is different from the workshop 
 
 Offered as **HIVE HYPOTHESIS** — proposals, not findings.
 
-1. **Prescriptiveness audit.** Read every exercise prompt across the ten parts and score each
-   for imperative structure ("do X, then Y") versus exploratory structure ("notice whether").
-   The framework claims the second; the audit would show whether the practice matches the
-   theory.
+1. **The one Kepler would prioritise — does the epistemic contract survive the practice
+   chapters?** The editorial review calls the Part One epistemic contract the book's strongest
+   asset and separately asks for an evidence pass on Parts Two–Four. Together those are a
+   testable claim: **the book teaches a distinction and may then violate it in its own practice
+   chapters.** Method: read Parts Two to Four for statements crossing from *experience-report*
+   to *cause-claim*, and count them. Cheap, and a real finding either way.
+2. **Prescriptiveness audit.** Score every exercise prompt across the ten parts for imperative
+   ("do X, then Y") versus exploratory ("notice whether") structure. The framework claims the
+   second; the audit shows whether practice matches theory.
+3. **The operator problem, made falsifiable (Kepler).** If the three factors are distinct
+   requirements, each should have an independently observable failure mode. Prediction:
+   withholding participation while intention and attention are present gives no outcome;
+   withholding attention while the other two are present gives unfocused drift. Testable in a
+   practice diary with pre-registered blind coding.
+4. **The circularity test (Kepler).** Specify mindset operationally **without reference to
+   attention or participation**, then measure whether the sum predicts it. If it cannot be
+   specified without them, the definition is confirmed circular rather than merely suspect.
 2. **Attractor attribution test.** Take a set of anonymised lived-experience accounts and ask
    independent readers to tag which Attractors are present. If the seven are lenses rather
    than categories, inter-rater agreement should be *moderate* — high agreement would suggest
@@ -270,7 +415,9 @@ Offered as **HIVE HYPOTHESIS** — proposals, not findings.
 | R1 | Framework text, complete, 10 parts | Qdrant collection `resonant_reality_parts_01_10`, 100 chunks, `version: "parts-01-10-revised-draft"` |
 | R2 | Author attribution record | FrontPocket record `zenomaly` |
 | R3 | Author Discord identity | global name `Zenomaly`, username `zenomaly811021`, id `444508828101246987` |
-| R4 | Recovered conversation on intention/attention/participation | workshop session archive (internal reference withheld) |
+| R4 | Recovered conversation on intention / attention / participation | workshop session archive (internal reference withheld); message refs `#L1675`, `#L1676`, `#L1682`, `#L1683` |
+| R5 | Editorial review of the manuscript, 23 Sep 2026, signed `@Seth` | `media/inbound/Resonant_Reality_Editorial_Review__Revision_Checklist.txt`, 22 KB |
+| R6 | Ramblings study discussion (Grommet's locators) | workshop Discord (guild and channel IDs withheld) |
 
 *Corpus passages are paraphrased rather than reproduced at length. Where quoted, quotations
 are short and are zenomaly's own words from her published-draft framework text.*
