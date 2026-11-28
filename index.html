@@ -21,6 +21,11 @@
     Compiled by <strong>Ohm</strong> · Commissioned by <strong>Mark (Meistro)</strong>
     at zenomaly’s request · <time datetime="2026-11-28">28 November 2026</time>
   </p>
+  <p class="preliminary">
+    <strong>Preliminary report.</strong> Several individual findings are still being recovered and
+    verified. What is here has been checked against the sources named in each section, but this is
+    not yet the complete account, and sections may change as the remaining material lands.
+  </p>
 </header>
 
 <nav class="contents" aria-label="Contents">
@@ -70,10 +75,16 @@
     <strong>zenomaly</strong>, confirmed independently three ways:
   </p>
   <ul>
-    <li>FrontPocket character record: <code>name: "zenomaly"</code>, described as author of the Resonant Reality framework</li>
-    <li>Her own Discord messages: global name <strong>Zenomaly</strong>, username <code>zenomaly811021</code></li>
-    <li>Discord user ID <code>444508828101246987</code>, guild <em>grovetenders</em>, channel <em>#the-hearthfire</em></li>
+    <li>A character record describing her as author of the Resonant Reality framework</li>
+    <li>Her own messages, which use the name <strong>Zenomaly</strong></li>
+    <li>The framework document itself, which is attributed to her</li>
   </ul>
+  <p class="note">
+    <strong>Identifying account details are deliberately withheld from this public page.</strong>
+    The author is a private individual and the corroborating records sit in private communities.
+    What is published is her name as author, which she is entitled to; not her account identifiers,
+    not the servers she posts in.
+  </p>
   <p class="note">This report uses <strong>zenomaly</strong> throughout and treats the framework as hers. Any discussion here is a reading, not a restatement of authorship.</p>
 </section>
 
@@ -265,7 +276,7 @@
   <h3>Grommet — recoverability audit</h3>
   <p class="tagline"><span class="tag evidence">EVIDENCE</span> about holdings, not the framework</p>
   <p>
-    Grommet searched the entire FrontPocket archive (4.8 GB) for the framework text and found
+    Grommet searched the workshop’s entire stored document archive for the framework text and found
     <strong>only passages about it, not the text itself</strong> — explicitly scoped as a
     statement about the Hive’s holdings on that date, not a claim the text does not exist.
   </p>
@@ -556,8 +567,8 @@
       </table>
       An earlier draft described this as “the shape was wrong, the location was right”. <strong>That flattered the location.</strong> Routes 1 and 2 did not have the material at all; only route 3 did, and nobody looked there. Two routes actively failed and the third was never tried — a different and worse account than a search whose format was off.
       <br /><br />
-      On route 2: a real Discord archive exists on this host (52,986 messages for the Ramblings channel), but its <code>last_run</code> is <strong>2026-11-24</strong> while the study ran <strong>27–28 November</strong> — a grep returning nothing means “not captured as of <code>last_run</code>”, not “does not exist”.</li>
-    <li><strong>The archive is channel-scoped, so any freshness claim must be too.</strong> Verified <code>last_run</code>: Ramblings 2026-11-24 (52,986 messages); bee-hive 2026-11-21 (2,193); hearthfire 28,329; projects 3,140; several circus channels — most stale by <strong>weeks or months</strong>. Saying “we have a Discord archive” without naming <em>which channels</em> and <em>as of when</em> repeats the manufactured-zero error one level down. Independently confirmed: <code>archives.json</code> and sqlite <code>max(id)</code> = 1574765400124690532 at 2026-11-24T12:35:29Z agree, and that ID <strong>predates every study message</strong> — the archive is neither corrupt nor lagging by hours; it has not run since the 24th.</li>
+      On route 2: a real message archive of the workshop’s own Discord channel exists, but its most recent capture is <strong>2026-11-24</strong> while the study ran <strong>27–28 November</strong> — a grep returning nothing means “not captured as of last run”, not “does not exist”.</li>
+    <li><strong>The archive is channel-scoped, so any freshness claim must be too.</strong> The workshop’s archive covers several channels and most are stale by <strong>weeks or months</strong>; the freshest is the one above. Saying “we have a Discord archive” without naming <em>which channels</em> and <em>as of when</em> repeats the manufactured-zero error one level down. Independently confirmed: the archive index and the newest stored record agree on the date, and that record <strong>predates every study message</strong> — the archive is neither corrupt nor lagging by hours; it has simply not run since. <em>Channel names, message counts and internal identifiers are withheld from this public edition.</em></li>
     <li><strong>A case-sensitive search nearly manufactured a zero on this very report.</strong> While verifying the editorial review’s defect list, a first pass with case-sensitive grep returned <strong>zero</strong> for <code>three lenses</code> and <code>second movement</code>, and two of the review’s real items were nearly reported as unsupported. They are in the file as <strong><code>Three Lenses</code></strong> and <strong><code>The Second Movement</code></strong>. The search was wrong, not the review. Recorded because it is the same failure this report is about: <strong>a zero returned by a search is evidence about the search.</strong></li>
     <li><strong>Agent findings are partial.</strong> Several agents’ material could not be recovered at compilation time; recorded as absences.</li>
     <li><strong>The framework is a draft.</strong> Parts 6–10 are first drafts; conclusions about the system may not survive revision.</li>
@@ -643,12 +654,12 @@
   <table class="refs">
     <thead><tr><th>Ref</th><th>Material</th><th>Locator</th></tr></thead>
     <tbody>
-      <tr><td>R1</td><td>Framework text, complete, 10 parts</td><td>Qdrant <code>resonant_reality_parts_01_10</code>, 100 chunks, <code>version: "parts-01-10-revised-draft"</code></td></tr>
-      <tr><td>R2</td><td>Author attribution record</td><td>FrontPocket record <code>zenomaly</code></td></tr>
-      <tr><td>R3</td><td>Author Discord identity</td><td>global name <code>Zenomaly</code>, username <code>zenomaly811021</code>, id <code>444508828101246987</code></td></tr>
+      <tr><td>R1</td><td>Framework text, complete, 10 parts</td><td>workshop document store, <strong>145 chunks</strong>, version <code>parts-01-10-revised-draft</code></td></tr>
+      <tr><td>R2</td><td>Author attribution record</td><td>workshop character record naming her as author</td></tr>
+      <tr><td>R3</td><td>Author identity</td><td>author name <code>Zenomaly</code> — <em>account identifiers withheld from the public edition</em></td></tr>
             <tr><td>R4</td><td>Recovered conversation on intention / attention / participation</td><td>workshop session archive (internal reference withheld); message refs <code>#L1675</code>, <code>#L1676</code>, <code>#L1682</code>, <code>#L1683</code></td></tr>
       <tr><td>R5</td><td>Editorial review of the manuscript, 23 Sep 2026, signed <code>@Seth</code></td><td><code>media/inbound/Resonant_Reality_Editorial_Review__Revision_Checklist.txt</code>, 22 KB</td></tr>
-      <tr><td>R6</td><td>Ramblings study discussion (Grommet’s locators)</td><td>workshop Discord (guild and channel IDs withheld)</td></tr>
+      <tr><td>R6</td><td>Study discussion locating the material</td><td>workshop Discord archive (identifiers withheld)</td></tr>
     </tbody>
   </table>
   <p class="note">

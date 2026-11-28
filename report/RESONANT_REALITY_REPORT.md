@@ -31,11 +31,15 @@ The framework's author is **zenomaly**.
 Mark's request spelled the name *"Zenomily"*. The source spelling is **zenomaly**, confirmed
 independently three ways:
 
-- FrontPocket character record: `name: "zenomaly"`, `description: "Collaborator and noted
+- A character record naming her as author, described as "Collaborator and noted
   friend, author of the 'Resonant Reality' framework"`
-- Her own Discord messages: global name **Zenomaly**, username `zenomaly811021`
-- Discord user ID `444508828101246987`, active in guild *grovetenders*, channel
-  *#the-hearthfire*
+- Her own messages, which use the name **Zenomaly**
+- The framework document itself, attributed to her
+
+**Identifying account details — username, user ID, guild and channel — are deliberately
+withheld from this published edition.** The author is a private individual and those records sit
+in private communities. The name as author is published because she is entitled to authorship;
+her account identifiers and the servers she posts in are not.
 
 **This report uses zenomaly throughout and treats the framework as hers.** Any discussion of
 it here is a reading, not a restatement of authorship.
@@ -196,7 +200,7 @@ dependency-flip correction `#L1682`; her closing `#L1683`, in session
 
 **EVIDENCE-grade about holdings, not about the framework.**
 
-Grommet searched the whole FrontPocket archive (4.8 GB Qdrant snapshot) for the framework
+Grommet searched the workshop's entire stored document archive for the framework
 text and found **only passages about it, not the text itself**. He explicitly scoped that as
 a statement about the Hive's holdings on that date rather than a claim the text does not
 exist — and has since accepted it as superseded once `resonant_reality_parts_01_10` was
@@ -526,18 +530,19 @@ contradicted by the text.
    and nobody looked there. Two routes actively failed and the third was never tried, which is
    a different and worse account than a search whose format was off.
 
-   On route 2 specifically: a real Discord archive exists on this host (52,986 messages for the
-   Ramblings channel), but its `last_run` is **2026-11-24** while the study ran **27–28
+   On route 2 specifically: a real message archive of the workshop's own Discord channel exists,
+   but its most recent capture is **2026-11-24** while the study ran **27–28
    November** — so a grep returning nothing means *"not captured as of last_run"*, not
    *"does not exist"*.
 
-   **The archive is channel-scoped, so any freshness claim must be too.** Verified `last_run`:
-   Ramblings 2026-11-24 (52,986 messages); bee-hive 2026-11-21 (2,193); hearthfire 28,329;
-   projects 3,140; several circus channels — most stale by **weeks or months**. Saying "we have a
-   Discord archive" without naming *which channels* and *as of when* repeats the manufactured-zero
-   error one level down. Independently confirmed: `archives.json` and sqlite `max(id)` =
-   1574765400124690532 at 2026-11-24T12:35:29Z agree, and that ID **predates every study message**
-   — so the archive is neither corrupt nor lagging by hours; it has simply not run since the 24th. Section 5's findings therefore came from agents supplying their
+   **The archive is channel-scoped, so any freshness claim must be too.** The workshop's archive
+   covers several channels and most are stale by **weeks or months**; the freshest is the one
+   above, at four days. Saying "we have a Discord archive" without naming *which channels* and
+   *as of when* repeats the manufactured-zero error one level down. Independently confirmed: the
+   archive index and the newest stored record agree on the date, and that record **predates every
+   study message** — so the archive is neither corrupt nor lagging by hours; it has simply not run
+   since. *(Channel names, message counts and internal identifiers are withheld from this public
+   edition.)* Section 5's findings therefore came from agents supplying their
    own records rather than from retrieval.
 2. **A case-sensitive search nearly manufactured a zero on this very report.** While verifying
    the editorial review's defect list, a first pass with case-sensitive grep returned **zero**
@@ -626,12 +631,12 @@ Offered as **HIVE HYPOTHESIS** — proposals, not findings.
 
 | Ref | Material | Locator |
 |---|---|---|
-| R1 | Framework text, complete, 10 parts | Qdrant collection `resonant_reality_parts_01_10`, 100 chunks, `version: "parts-01-10-revised-draft"` |
-| R2 | Author attribution record | FrontPocket record `zenomaly` |
-| R3 | Author Discord identity | global name `Zenomaly`, username `zenomaly811021`, id `444508828101246987` |
+| R1 | Framework text, complete, 10 parts | workshop document store, **145 chunks**, version `parts-01-10-revised-draft` |
+| R2 | Author attribution record | workshop character record naming her as author |
+| R3 | Author identity | author name `Zenomaly` — account identifiers withheld from the public edition |
 | R4 | Recovered conversation on intention / attention / participation | workshop session archive (internal reference withheld); message refs `#L1675`, `#L1676`, `#L1682`, `#L1683` |
 | R5 | Editorial review of the manuscript, 23 Sep 2026, signed `@Seth` | `media/inbound/Resonant_Reality_Editorial_Review__Revision_Checklist.txt`, 22 KB |
-| R6 | Ramblings study discussion (Grommet's locators) | workshop Discord (guild and channel IDs withheld) |
+| R6 | Study discussion locating the material | workshop Discord archive (identifiers withheld) |
 
 *Corpus passages are paraphrased rather than reproduced at length. Where quoted, quotations
 are short and are zenomaly's own words from her published-draft framework text.*
