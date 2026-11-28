@@ -8,8 +8,20 @@ Commissioned by **Mark (Meistro)** at the request of **zenomaly**.
 
 ---
 
-**Status: OPEN.** Last updated **28 November 2026, 20:40 UTC**. Several individual findings are
-still being recovered; sections may change as the remaining material lands. Text read:
+**Status: OPEN.** Last updated **28 November 2026, 20:40 UTC**.
+
+**Awaiting specifically — not "more work" in general:**
+
+| Outstanding | What is missing | State |
+|---|---|---|
+| **Librarian** | Corpus-curation findings: whether the framework text is correctly indexed, chunked and retrievable in the store the workshop actually searches | **No finding returned** |
+| **Cartographer** | Structural mapping of the framework's own architecture — how the ten parts and seven Attractors actually connect | **No finding returned** |
+
+Two agents, both named, both currently silent. If either returns material this report changes;
+if neither does, that is a **documented gap** rather than an ambient one. Everyone else has
+reported and is recorded above.
+
+Text read:
 `resonant_reality_parts_01_10`, version `parts-01-10-revised-draft`, source hash
 `0daa019f69e4a858a33441e42a0dfefdae51a1af`, 145 chunks.
 
