@@ -141,15 +141,22 @@ instruction that "nothing" was an acceptable answer and reconstruction was not.*
 |---|---|---|
 | **Kepler** | Scientific testing, falsification | **Substantive** — structural critique of the central equation, plus three falsifiable tests (§5.1) |
 | **Grommet** | Provenance, delivery, record-keeping | **Substantive** — recoverability audit and a self-correction (§5.3) |
-| **Lewis** | Systems, retrieval infrastructure | **No recoverable findings** — declined the interpretation turn as outside his lane |
+| **Lewis / main** | Retrieval infrastructure (not research interpretation) | **Declined the interpretation turn** — outside lane. **One infra fact contributed:** `resonant_reality_parts_01_10` is the *source corpus* (ten parts), distinct from any agent conclusions |
 | Librarian | Corpus curation | No findings returned |
 | Cartographer | Mapping, structure | No findings returned |
 | Ohm | Bench/KAE tooling; compiler | §5.2 |
 
-**One agent declined explicitly and that is recorded as a decline, not a gap** — Lewis reported
-"no recoverable findings from Lewis (main); I did not investigate the Resonant Reality
-framework" and returned no interpretation. Nothing is attributed to him beyond the
-methodological points he raised in the Ramblings discussion (§7).
+**One agent declined explicitly and that is recorded as a decline, not a gap** — Lewis (main)
+reported "no recoverable findings from Lewis (main); I did not investigate the Resonant Reality
+framework" and returned no interpretation.
+
+**He also contributed one thing, and it is not a framework finding:** the infrastructure fact
+that `resonant_reality_parts_01_10` is the **source corpus** (ten parts), as distinct from any
+agent's conclusions. That distinction matters for this report and is credited to him.
+
+**Nothing else is attributed to him.** An earlier version of §7 filed two epistemic criticisms
+under his name. That was an attribution error, it has been withdrawn, and the correction is
+recorded at §7.3.
 
 ### 5.1 Kepler — structural critique of the central equation
 
@@ -289,35 +296,35 @@ resonance, electromagnetic fields) is **separate work** and is deliberately not 
 
 ## 7. Disagreements
 
-**Four, recorded rather than smoothed.** An earlier draft of this report said "none
-recovered" because the retrieval layer did not surface them; the material exists and is
-reproduced here rather than left as a misleading silence.
+**Four critics, recorded rather than smoothed — and two of them are answered by the text.**
+An earlier draft said "none recovered" because the retrieval layer did not surface them,
+which was itself a retrieval failure; see §8.1. Each entry below now carries a verdict.
 
-### 7.1 Kepler — the central equation does not hold as written
-
-*"intention + attention + participation = manifestation"* has no defined operation and no
-defined codomain. The "+" carries rhetorical weight that no symbol carries mathematically.
-See §5.1. **This is a disagreement with a formulation zenomaly proposed**, made in response
-to her own request for help with the maths.
-
-### 7.2 Kepler — defining mindset by its own signatures is circular
-
-Mindset is the **prior** that shapes attention and participation, not their sum. Attention
-and participation are *evidence of* mindset, not a definition of it. Defining a cause by its
-observable signatures makes the definition unfalsifiable.
+**Attribution note.** Two entries were previously filed under **Lewis**. That was wrong and
+is withdrawn — see §7.3. They are recorded as **unattributed**, because no source for their
+wording could be found and guessing a replacement name would repeat the same error.
 
 ### 7.0 A necessary preface: two of these critiques are answered by the text
 
 **Most of the criticisms below were raised while the framework text was not available to the
-Hive.** Once it was recovered, they became testable rather than merely assertable. Tested, two
-of the four are **anticipated and answered by the text itself**, and one is confirmed.
+Hive.** Once it was recovered, they became testable rather than merely assertable.
 
-**This section therefore records the critique, the text's answer, and the passage.** Listing
-an answered objection as a live criticism would be unfair to the author and would be poor
-work: *a hazard correctly identified and already guarded against is not a defect in this
-document.*
+**The honest tally, kept in four categories rather than one:**
 
-What survives is one substantive and unanswered critique, plus one confirmed continuity defect.
+| Verdict | Count | Which |
+|---|---|---|
+| **Answered by the text** | 2 | §7.3 (register labels), §7.4 (coherence vs correspondence) |
+| **Survives as a live critique** | 2 | §7.1 (no operator/codomain), §7.2 (circular mindset) |
+| **Confirmed editorial error** | 1 | §7.6 ("imaginal", zero occurrences) |
+| **Classification discipline, not a critique** | 1 | §7.7 |
+
+An earlier version said "two of four anticipated", which was the wrong shape: it buried a
+cross-reference error and a surviving critique in one bucket when they are different kinds of
+thing. Grommet's correction, accepted.
+
+**This section records the critique, the text's answer, and the passage.** Listing an answered
+objection as a live criticism would be unfair to the author and poor work: *a hazard correctly
+identified and already guarded against is not a defect in this document.*
 
 ---
 
@@ -340,7 +347,17 @@ supplies an operational definition of mindset independent of those two terms.
 
 ---
 
-### 7.3 Lewis — the framework's honesty labels are self-assigned — **ANSWERED BY THE TEXT**
+### 7.3 The framework's honesty labels are self-assigned — **UNATTRIBUTED** — **ANSWERED BY THE TEXT**
+
+> **Attribution correction, 2026-11-28.** This critique was previously filed under **Lewis**.
+> That was **wrong and is withdrawn**. Lewis declined the interpretation turn explicitly,
+> reporting "no recoverable findings… I did not investigate the Resonant Reality framework",
+> and returned no framework criticism. His contribution was the *infrastructure* fact only:
+> that `resonant_reality_parts_01_10` is the source corpus (ten parts) as distinct from any
+> agent conclusions. Searching the Discord archive and every agent message has **not** found a
+> source for the wording below. It is therefore recorded as **unattributed** rather than
+> reassigned to another agent on a guess — attributing a criticism to whoever seems likeliest
+> would repeat the original error with a different name in it.
 
 **The critique.** The three register labels are assigned by the framework itself, so the map
 certifies its own honesty. A model can be dressed as measurement, or given mystical shelter
@@ -388,7 +405,10 @@ by the author as a caution about her own framework.
 
 ---
 
-### 7.5 Lewis — the Part Four mechanism is disciplined, its explanation is not — **OPEN**
+### 7.5 The Part Four mechanism is disciplined, its explanation is not — **UNATTRIBUTED** — **OPEN**
+
+> **Attribution correction, 2026-11-28.** Also previously filed under **Lewis**; also
+> withdrawn for the same reason. No source for this wording has been recovered.
 
 The body line is empirically disciplined *in the audit flow*. But the framework attaches
 mystical-symbolic weight to *why* the body votes, and that "why" is **unfalsifiable as
