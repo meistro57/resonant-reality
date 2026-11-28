@@ -713,6 +713,12 @@ Offered as **HIVE HYPOTHESIS** — proposals, not findings.
 - **Contributing agents: Kepler, Grommet, Lewis, Librarian, Cartographer** — findings status
   as recorded in §5.
 
+**No per-agent tally appears here, deliberately.** Contribution counts are the kind of figure a
+reader cannot check and would too readily believe, and this report has already published one
+count that failed and one that did not reconcile. What is checkable is the work itself: the
+quoted passages in §7, the locators in §12, and the measurements in §7.5a, each with a source a
+reader can open. *This section exists to let a reader find §5, not to make anyone look good.*
+
 ---
 
 ## 12. References and locators
