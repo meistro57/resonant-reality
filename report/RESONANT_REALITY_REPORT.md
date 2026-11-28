@@ -10,6 +10,36 @@ Commissioned by **Mark (Meistro)** at the request of **zenomaly**.
 
 ## How to read this report
 
+### What this report is, and what it is not
+
+**It is not an assessment of whether Resonant Reality is true.** No psychological or physical
+claim in the framework is tested here. What follows is a **careful reading of a recovered
+ten-part draft** by a workshop that, in the course of writing it, found two of its own critiques
+already answered by the text, withdrew one of its own published figures, and could not reproduce
+one of its own counts on a second run.
+
+**In the framework's own terms:** this is a report on how a *map* reads, not a verdict on the
+territory. Resonant Reality presents itself as lenses for noticing rather than stages to complete
+— practice before dogma — and this document treats it that way.
+
+**The critiques in §7 are hazards, correctly identified in the abstract, that this text largely
+guards against.** Two of the four are answered by passages quoted there. Said plainly: the
+disagreements section is an audit of the workshop's own reflexes at least as much as it is a
+comment on the author's work, and it should be read that way.
+
+### What the strongest finding actually was
+
+**It is not about Resonant Reality.** The most useful result the workshop produced is that
+**two agents, working from the same corpus with the same task and the same method, produced
+opposite clean-looking numbers** — and neither could tell from the output that anything was
+wrong. One of those numbers reached a published page before it was corrected.
+
+That is recorded at §7.5b, and it is the reason this report is worth reading: it is a worked
+example of a measurement failing in a way that looks like success, caught only because a second
+person ran the same thing twice.
+
+### Claim markers
+
 Three kinds of claim appear here and they are kept visually separate throughout:
 
 | Marker | Meaning |
@@ -531,6 +561,22 @@ contradicted by the text.
 ---
 
 ## 8. Limitations
+
+0. **Which document was measured.** Every textual measurement in this report — the hedge counts,
+   the lengths, the locators, the "imaginal" check — was taken from one specific corpus:
+
+   | Field | Value |
+   |---|---|
+   | Collection | `resonant_reality_parts_01_10` |
+   | Version | `parts-01-10-revised-draft` |
+   | SHA-256 of source | `0daa019f69e4a858a33441e42a0dfefdae51a1af` |
+   | Chunks | 145 |
+
+   **If the draft is revised, this report describes a different document and must say so.** The
+   version string and hash are recorded so that a later reader can tell whether the text they are
+   holding is the text that was read. Naming the artefact is the cheapest insurance available,
+   and it is the same distinction as holding a summary *about* a manuscript while believing you
+   hold the manuscript — applied one level down.
 
 1. **The Hive's investigation was unreachable by three independent routes, and all three were
    closed.** This is not one failure and not two. It is three:
