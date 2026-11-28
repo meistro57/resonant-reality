@@ -270,7 +270,7 @@ Offered as **HIVE HYPOTHESIS** — proposals, not findings.
 | R1 | Framework text, complete, 10 parts | Qdrant collection `resonant_reality_parts_01_10`, 100 chunks, `version: "parts-01-10-revised-draft"` |
 | R2 | Author attribution record | FrontPocket record `zenomaly` |
 | R3 | Author Discord identity | global name `Zenomaly`, username `zenomaly811021`, id `444508828101246987` |
-| R4 | Recovered conversation on intention/attention/participation | session archive `kepler/4e0a4d91-ed67-40cd-bf77-da7dad9542b3` |
+| R4 | Recovered conversation on intention/attention/participation | workshop session archive (internal reference withheld) |
 
 *Corpus passages are paraphrased rather than reproduced at length. Where quoted, quotations
 are short and are zenomaly's own words from her published-draft framework text.*
