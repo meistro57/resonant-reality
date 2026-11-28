@@ -354,3 +354,37 @@ footer .small { font-size: 0.76rem; }
   a { color: #000; text-decoration: underline; }
   figure.diagram { border: 1px solid #ccc; }
 }
+
+/* ---------- verdict tags (disagreements) ---------- */
+
+.tag {
+  display: inline-block;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  padding: 0.16rem 0.44rem;
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-left: 0.45rem;
+  background: #efe6d8;
+  color: #6b5a3e;
+  border: 1px solid #d9cbb4;
+}
+.tag.answered {
+  background: #e2efe3;
+  color: #2e5e3a;
+  border-color: #b9d8bd;
+}
+
+/* plain blockquotes used in the disagreements section */
+
+section blockquote:not(.framework-quote) {
+  margin: 0.9rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid #c9bda4;
+  background: rgba(255, 253, 246, 0.7);
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+section blockquote:not(.framework-quote) em { font-style: italic; }

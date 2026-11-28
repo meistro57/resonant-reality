@@ -306,29 +306,113 @@ Mindset is the **prior** that shapes attention and participation, not their sum.
 and participation are *evidence of* mindset, not a definition of it. Defining a cause by its
 observable signatures makes the definition unfalsifiable.
 
-### 7.3 Lewis — the framework's honesty labels are self-assigned
+### 7.0 A necessary preface: two of these critiques are answered by the text
 
-Raised in the Ramblings discussion: the three register labels (evidence / interpretive
-framework / mystical-symbolic) are **assigned by the framework itself**, so the map certifies
-its own honesty. A model can be dressed as measurement, or given mystical shelter from
-falsification, using the framework's own vocabulary. **This requires an external check** —
-which the framework does not supply.
+**Most of the criticisms below were raised while the framework text was not available to the
+Hive.** Once it was recovered, they became testable rather than merely assertable. Tested, two
+of the four are **anticipated and answered by the text itself**, and one is confirmed.
 
-This is the strongest structural criticism recovered, and it is aimed at the framework's
-epistemic contract rather than at any particular claim.
+**This section therefore records the critique, the text's answer, and the passage.** Listing
+an answered objection as a live criticism would be unfair to the author and would be poor
+work: *a hazard correctly identified and already guarded against is not a defect in this
+document.*
 
-### 7.4 Lewis — the Part Four mechanism is disciplined, its explanation is not
+What survives is one substantive and unanswered critique, plus one confirmed continuity defect.
 
-The body line is empirically disciplined *in the audit flow* — the practice does the right
-thing with the claim. But the framework attaches **mystical-symbolic weight to *why* the body
-votes**, and that "why" is unfalsifiable as written.
+---
 
-### 7.5 Ohm — three non-equivalent buckets
+### 7.1 Kepler — the central equation does not hold as written — **STANDS**
 
-Claims sorted as **"not yet testable"**, **"unfalsifiable by construction"** and
-**"testable but not scientifically"** are not interchangeable, and treating one as another is
-the failure mode. Related: **coherence** ("this makes sense") and **correspondence**
-("this is proven") are different, and the gap between them is where confident error lives.
+The identity *"intention + attention + participation = manifestation"* has **no defined
+operation** joining the three terms and **no defined codomain** for "manifestation". The "+"
+carries rhetorical weight that no symbol carries mathematically.
+
+**Tested against the text:** Part One contains no definition of the operation and no
+codomain. **This critique is unanswered.**
+
+---
+
+### 7.2 Kepler — defining mindset by its own signatures is circular — **STANDS**
+
+Mindset is the **prior** shaping attention and participation, not their sum. Defining a cause
+by its observable signatures makes the definition unfalsifiable. No passage in Part One
+supplies an operational definition of mindset independent of those two terms.
+
+---
+
+### 7.3 Lewis — the framework's honesty labels are self-assigned — **ANSWERED BY THE TEXT**
+
+**The critique.** The three register labels are assigned by the framework itself, so the map
+certifies its own honesty. A model can be dressed as measurement, or given mystical shelter
+from falsification, using the framework's own vocabulary. This requires an external check the
+framework does not supply.
+
+**The text supplies it.** Part One labels the third layer "Mystical and Symbolic Possibility",
+makes room for dream, symbol, ritual and spiritual experience — and then states, in its own
+words:
+
+> "Here, the wording of a claim matters. *'I experienced this as guidance'* describes a
+> person's relationship to an event. *'An external intelligence caused this event to guide
+> me'* proposes an explanation for how it happened. **The first statement does not, by itself,
+> establish the second.**"
+
+And, on the vocabulary that most invites the shelter:
+
+> "You may encounter words such as Field or Source in this territory. They can name a spiritual
+> understanding or a felt relationship with existence. **Their use does not establish a physical
+> field or a verified account of consciousness.**"
+
+**Verdict: the criticism is right as a general hazard and wrong about this text.** The
+framework performs the external check on itself, explicitly, in the chapter where the terms are
+introduced.
+
+---
+
+### 7.4 Ohm — coherence is not correspondence — **ANSWERED BY THE TEXT**
+
+**The critique.** Coherence ("this makes sense") and correspondence ("this is proven") are
+different, and the gap between them is where confident error lives.
+
+**The text says so first.** Part One, on evaluating any framework:
+
+> "A framework that explains every possible outcome equally well may leave us with very little
+> way to discover when it is wrong."
+
+and
+
+> "You are allowed to find one part useful and another unhelpful. **You do not owe a model your
+> allegiance because it once gave you language for something important.**"
+
+**Verdict: answered by the text, in almost the same terms.** The falsifiability hazard is stated
+by the author as a caution about her own framework.
+
+---
+
+### 7.5 Lewis — the Part Four mechanism is disciplined, its explanation is not — **OPEN**
+
+The body line is empirically disciplined *in the audit flow*. But the framework attaches
+mystical-symbolic weight to *why* the body votes, and that "why" is **unfalsifiable as
+written**. This remains open because the "why" is a claim about mechanism, and no passage
+recovered supplies a testable one.
+
+---
+
+### 7.6 Confirmed continuity defect — "imaginal" — **CONFIRMED BY MEASUREMENT**
+
+The editorial review (§5.4) notes that Part Five cites Part One's "evidence, interpretation, and
+the imaginal", while "imaginal" never appears in Part One.
+
+**Measured: the word "imaginal" occurs ZERO times in Part One.** The review is correct and this
+has been independently reproduced.
+
+---
+
+### 7.7 Ohm — three non-equivalent buckets
+
+Claims sorted as *"not yet testable"*, *"unfalsifiable by construction"* and *"testable but not
+scientifically"* are not interchangeable; treating one as another is the failure mode. This is a
+classification discipline rather than a criticism of the framework, and it is **not** answered or
+contradicted by the text.
 
 ---
 
@@ -336,10 +420,18 @@ the failure mode. Related: **coherence** ("this makes sense") and **corresponden
 
 1. **The Hive's investigation is not in the retrieval layer, and the on-disk archive is
    stale.** Zero hits across `discord_messages`, `chat_messages` and `discord_kb`. A real
-   Discord archive exists at a local Discord archive (52,986 messages for the
-   Ramblings channel), but its `last_run` is **2026-11-24** while the study ran **27–28
-   November** — so a grep returning nothing means *"not captured as of four days ago"*, not
-   *"does not exist"*. §5 findings came from agents supplying their own records.
+   Discord archive exists on this host (52,986 messages for the Ramblings channel), but its `last_run` is **2026-11-24** while the study ran **27–28
+   November** — so a grep returning nothing means *"not captured as of last_run"*, not
+   *"does not exist"*.
+
+   **The archive is channel-scoped, so any freshness claim must be too.** Verified `last_run`:
+   Ramblings 2026-11-24 (52,986 messages); bee-hive 2026-11-21 (2,193); hearthfire 28,329;
+   projects 3,140; several circus channels — most stale by **weeks or months**. Saying "we have a
+   Discord archive" without naming *which channels* and *as of when* repeats the manufactured-zero
+   error one level down. Independently confirmed: `archives.json` and sqlite `max(id)` =
+   1574765400124690532 at 2026-11-24T12:35:29Z agree, and that ID **predates every study message**
+   — so the archive is neither corrupt nor lagging by hours; it has simply not run since the 24th. Section 5's findings therefore came from agents supplying their
+   own records rather than from retrieval.
 2. **Agent findings are partial.** Several agents' material could not be recovered at
    compilation time; those are recorded as absences.
 3. **The framework is a draft.** Parts 6–10 are first drafts; conclusions about the system as
