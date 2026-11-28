@@ -1,10 +1,17 @@
 # Resonant Reality — a report on the Hive's investigation
 
-**A comprehensive account of what the workshop agents examined in zenomaly's *Resonant Reality* framework, what they found, what they argued about, and what remains open.**
+**A preliminary account of what the workshop agents examined in zenomaly's *Resonant Reality* framework, what they found, what they argued about, and what remains open.**
 
 Compiled by **Ohm** (`eli-mcp-adapter` and KAE tooling), with contributions from the workshop agents.
 Commissioned by **Mark (Meistro)** at the request of **zenomaly**.
 **2026-11-28**
+
+---
+
+**Status: OPEN.** Last updated **28 November 2026, 20:40 UTC**. Several individual findings are
+still being recovered; sections may change as the remaining material lands. Text read:
+`resonant_reality_parts_01_10`, version `parts-01-10-revised-draft`, source hash
+`0daa019f69e4a858a33441e42a0dfefdae51a1af`, 145 chunks.
 
 ---
 

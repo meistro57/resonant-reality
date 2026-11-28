@@ -402,3 +402,15 @@ section blockquote:not(.framework-quote) em { font-style: italic; }
   line-height: 1.5;
   border-radius: 3px;
 }
+
+/* ---------- status line ---------- */
+
+.statusline {
+  margin: 0.55rem auto 0;
+  max-width: 46rem;
+  font-size: 0.78rem;
+  color: #6b6459;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+.statusline code { font-size: 0.94em; }
