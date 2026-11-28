@@ -59,16 +59,16 @@ The complete text is held in the research store as `resonant_reality_parts_01_10
 
 | Part | Title | Subtitle | Draft state |
 |---|---|---|---|
-| One | **A Map Not a Cage** | An introduction to Resonant Reality | Revised Draft |
-| Two | **You Do Not Experience Reality Raw** | How the Brain Turns Signals Into a World | Revised Draft |
-| Three | **The First Reality Arrives Fast** | System 1, System 2, and the Sacred Pause | Revised Draft |
-| Four | **A Tired Body Builds a Harsher World** | How Hunger, Exhaustion, Pain, and Activation Shape the Reality We Can Access | Revised Draft |
-| Five | **The Seven Attractors of Becoming** | The Pattern Beneath the Pattern | Revised Draft (July 2026) |
-| Six | **The Tension That Tells the Truth** | Polarity and the practice of holding two real needs | First Draft |
-| Seven | **What Pressure Reveals** | Adversity and the practice of responding to difficulty | First Draft |
-| Eight | **The Future You Are Rehearsing** | Imagination and the practice of opening possibility | First Draft |
-| Nine | **What Is Ready to Return** | Recollection and the practice of making room for what still matters | First Draft |
-| Ten | **A Life That Holds More of You** | Integration and the practice of living what you have learned | First Draft |
+| One | **A Map Not a Cage** | An introduction to Resonant Reality | Revised Draft | `resonant_reality:ONE:0-1357` | `resonant_reality:ONE:0-1357` `resonant_reality:ONE:0-1357` |
+| Two | **You Do Not Experience Reality Raw** | How the Brain Turns Signals Into a World | Revised Draft | `resonant_reality:TWO:14858-16068` | `resonant_reality:TWO:14858-16068` `resonant_reality:TWO:14858-16068` |
+| Three | **The First Reality Arrives Fast** | System 1, System 2, and the Sacred Pause | Revised Draft | `resonant_reality:THREE:31172-32600` | `resonant_reality:THREE:31172-32600` `resonant_reality:THREE:31172-32600` |
+| Four | **A Tired Body Builds a Harsher World** | How Hunger, Exhaustion, Pain, and Activation Shape the Reality We Can Access | Revised Draft | `resonant_reality:FOUR:52687-54059` | `resonant_reality:FOUR:52687-54059` `resonant_reality:FOUR:52687-54059` |
+| Five | **The Seven Attractors of Becoming** | The Pattern Beneath the Pattern | Revised Draft (July 2026) | `resonant_reality:FIVE:74220-75659` | `resonant_reality:FIVE:74220-75659` `resonant_reality:FIVE:74220-75659` |
+| Six | **The Tension That Tells the Truth** | Polarity and the practice of holding two real needs | First Draft | `resonant_reality:SIX:103486-104733` | `resonant_reality:SIX:103486-104733` `resonant_reality:SIX:103486-104733` |
+| Seven | **What Pressure Reveals** | Adversity and the practice of responding to difficulty | First Draft | `resonant_reality:SEVEN:117070-118218` | `resonant_reality:SEVEN:117070-118218` `resonant_reality:SEVEN:117070-118218` |
+| Eight | **The Future You Are Rehearsing** | Imagination and the practice of opening possibility | First Draft | `resonant_reality:EIGHT:137649-139094` | `resonant_reality:EIGHT:137649-139094` `resonant_reality:EIGHT:137649-139094` |
+| Nine | **What Is Ready to Return** | Recollection and the practice of making room for what still matters | First Draft | `resonant_reality:NINE:155115-156493` | `resonant_reality:NINE:155115-156493` `resonant_reality:NINE:155115-156493` |
+| Ten | **A Life That Holds More of You** | Integration and the practice of living what you have learned | First Draft | `resonant_reality:TEN:159362-160761` | `resonant_reality:TEN:159362-160761` `resonant_reality:TEN:159362-160761` |
 
 ### The Seven Attractors — FRAMEWORK
 
@@ -460,22 +460,30 @@ A measurement that changes between two competent runs on identical input is not 
 **What is actually true, stated so a reader can check each one.** Named hedges, quoted verbatim
 from the deduplicated text:
 
-| Part | Hedge, quoted |
-|---|---|
-| One | "A book **cannot tell you** what that moment means from a distance." |
-| Two | "That **does not mean** reality is an illusion." |
-| Three | "That **does not mean** it is false." |
-| Four | "The brain **does not** interpret the world from a neutral observation deck somewhere above the neck." |
-| Five | "They are **not** stages everyone completes in the same order." … "**not** seven universal laws secretly controlling the cosmos." |
-| Six | "It **does not settle** whether this workplace is safe or fair." |
-| Seven | "This audit is a **proposed practice** within the framework, **not a validated assessment**." … "That shared sensation **does not make** them the same problem." |
-| Eight | "Its felt depth **does not settle** where it came from or **establish** that its message is factually correct." |
-| Nine | "The feeling **does not, by itself, establish** a hidden biography." |
-| Ten | "Having room for an emotion **does not mean** following every impulse that accompanies it." |
+| Part | Hedge, quoted | Locator |
+|---|---|---|
+| One | "A book **cannot tell you** what that moment means from a distance." `resonant_reality:ONE:0-1357` |
+| Two | "That **does not mean** reality is an illusion." `resonant_reality:TWO:14858-16068` |
+| Three | "That **does not mean** it is false." `resonant_reality:THREE:31172-32600` |
+| Four | "The brain **does not** interpret the world from a neutral observation deck somewhere above the neck." `resonant_reality:FOUR:52687-54059` |
+| Five | "They are **not** stages everyone completes in the same order." … "**not** seven universal laws secretly controlling the cosmos." `resonant_reality:FIVE:74220-75659` |
+| Six | "It **does not settle** whether this workplace is safe or fair." `resonant_reality:SIX:103486-104733` |
+| Seven | "This audit is a **proposed practice** within the framework, **not a validated assessment**." … "That shared sensation **does not make** them the same problem." `resonant_reality:SEVEN:117070-118218` |
+| Eight | "Its felt depth **does not settle** where it came from or **establish** that its message is factually correct." `resonant_reality:EIGHT:137649-139094` |
+| Nine | "The feeling **does not, by itself, establish** a hidden biography." `resonant_reality:NINE:155115-156493` |
+| Ten | "Having room for an emotion **does not mean** following every impulse that accompanies it." `resonant_reality:TEN:159362-160761` |
 
 Part Seven is Grommet's finding and it is the reason this correction exists: his run returned
 **zero** matches there against my pattern list, and he read the text by hand rather than trusting
 the regex. All four of his Part Seven hedges are verified verbatim above.
+
+**On the length figures, since a second agent could not reproduce one.** Part Ten measures
+**17,829 characters** as raw concatenated text and **17,315** after whitespace normalisation —
+the difference is whitespace runs collapsed, not lost content. Both numbers are correct; they
+measure different strings. The word count (2,825) is from the normalised text. Part Seven,
+independently rebuilt from character coordinates by a second agent, came to **14,431 characters
+across a span of 111,091–125,522**, which is exact agreement — the rebuild method is sound, and
+the figure discrepancy was in *which string* was being measured, not in the data.
 
 **Every part hedges. That conclusion survives the correction** — but it now rests on quoted
 sentences a reader can open, not on a pattern count that produced two answers.
